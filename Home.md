@@ -13,6 +13,6 @@ The game closed before showing the score get by the player.
 
 3)Have sounds for movement and eating and also background music.
 
-4) Ability to change background colors.
+4)Ability to change background colors.
 
-5) Have the points show in real time.
+5)Have the points show in real time.
