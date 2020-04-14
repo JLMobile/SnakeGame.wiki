@@ -1,7 +1,6 @@
 # Project Details
 ## **Current state of the program**
-The game was running fine but the programs was closing abruptly when it should have showed a message and the score.
-The scoring system was not functioning properly either.
+The game was running fine with a few bugs here and there and we will try to fix them as a team.
 
 ## **Functional Issues of the Snake Game**
 
