@@ -6,8 +6,13 @@ The basic function of the program was considered complete except it does not sho
 The pause of the game by clicking on the game windows doesn't pause the food count down timing.
 The game closed before showing the score get by the player.
 ## Extension Ideas
-Add background color to the game.
-Increase stage selection.
-Add in some background music.
-Make a count down timer showing in the windows.
-Make a real time score viewer.
+
+1)Ability to change the speed of the snake (slower or faster),
+
+2)Have different types of levels or obstacles.
+
+3)Have sounds for movement and eating and also background music.
+
+4) Ability to change background colors.
+
+5) Have the points show in real time.
