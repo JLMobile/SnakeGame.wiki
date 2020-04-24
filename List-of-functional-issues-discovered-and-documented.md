@@ -1,4 +1,4 @@
-# # Functional Issues of the Snake Game
+# Functional Issues of the Snake Game
 1)The snake moves faster vertically.
 
 2)The body of the snake is longer while moving vertically.
