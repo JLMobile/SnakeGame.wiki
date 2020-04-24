@@ -1,6 +1,6 @@
 # Project Details
 ## **Current state of the program**
-The game was running fine with a few bugs here and there and we will try to fix them as a team.
+The game was running fine with a few bugs here and there and we will try to fix them as a team. We fixed the bugs in week 5.
 
 ## **Functional Issues of the Snake Game**
 
